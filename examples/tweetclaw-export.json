@@ -1,0 +1,18 @@
+{
+  "tweets": [
+    {
+      "id_str": "1900000000000000000",
+      "text": "The launch dashboard helped the team spot support questions early.",
+      "author": {
+        "username": "launchops"
+      },
+      "created_at": "2026-06-17T12:00:00Z"
+    },
+    {
+      "id_str": "1900000000000000001",
+      "full_text": "Customers keep asking for clearer setup docs and faster replies.",
+      "username": "productvoice",
+      "created_at": "2026-06-17T12:05:00Z"
+    }
+  ]
+}
